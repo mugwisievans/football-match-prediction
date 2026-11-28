@@ -1,0 +1,669 @@
+country,wiki_title,our_team,score,confirmed
+Austria,FK Austria Wien,Austria Vienna,0.85,0
+Austria,TSV Hartberg,Hartberg,1.00,0
+Austria,LASK,LASK,1.00,0
+Austria,SK Rapid Wien,SK Rapid,0.88,0
+Austria,Red Bull Salzburg,Salzburg,0.87,0
+Austria,Sturm Graz,Sturm Graz,1.00,0
+Austria,Wolfsberger AC,Wolfsberger AC,1.00,0
+Belgium,RSC Anderlecht,Anderlecht,1.00,0
+Belgium,Royal Antwerp FC,Antwerp,1.00,0
+Belgium,K Beerschot VA,Beerschot VA,0.96,0
+Belgium,SK Beveren,Beveren,1.00,0
+Belgium,Cercle Brugge KSV,Cercle Brugge,1.00,0
+Belgium,Royal Charleroi SC,Charleroi,1.00,0
+Belgium,Club Brugge KV,Club Brugge,1.00,0
+Belgium,FCV Dender EH,Dender,0.92,0
+Belgium,KAS Eupen,Eupen,1.00,0
+Belgium,KRC Genk,Genk,1.00,0
+Belgium,KAA Gent,Gent,1.00,0
+Belgium,KV Kortrijk,Kortrijk,1.00,0
+Belgium,K.S.C. Lokeren Oost-Vlaanderen,Lokeren,1.00,0
+Belgium,Lommel SK,Lommel SK,1.00,0
+Belgium,KV Mechelen,Mechelen,1.00,0
+Belgium,Royal Excel Mouscron,Mouscron,0.89,0
+Belgium,Royal Mouscron-Péruwelz,Mouscron-Peruwelz,1.00,0
+Belgium,K.V. Oostende,Oostende,1.00,0
+Belgium,Oud-Heverlee Leuven,Oud-Heverlee Leuven,1.00,0
+Belgium,RAAL La Louvière,RAAL La Louviere,1.00,0
+Belgium,R.W.D. Molenbeek (2015),RWD Molenbeek,1.00,0
+Belgium,Royal Football Club Seraing,Seraing,1.00,0
+Belgium,Sint-Truidense VV,St Truiden,1.00,0
+Belgium,Union Saint-Gilloise,St. Gilloise,1.00,0
+Belgium,Standard Liège,Standard,0.89,0
+Belgium,Waasland-Beveren,Waasland-Beveren,1.00,0
+Belgium,SV Zulte Waregem,Waregem,0.88,0
+Belgium,KVC Westerlo,Westerlo,1.00,0
+Denmark,Brøndby IF,Brondby,0.92,0
+Denmark,F.C. Copenhagen,FC Copenhagen,1.00,0
+Denmark,Midtjylland,Midtjylland,1.00,0
+Denmark,FC Nordsjælland,Nordsjaelland,0.92,0
+Denmark,Randers FC,Randers FC,1.00,0
+Denmark,Silkeborg IF,Silkeborg,1.00,0
+Denmark,Sønderjyske Fodbold,Sonderjyske,0.95,0
+England,AFC Wimbledon,AFC Wimbledon,1.00,0
+England,Accrington Stanley F.C.,Accrington,0.89,0
+England,Aldershot Town F.C.,Aldershot,0.91,0
+England,Altrincham F.C.,Altrincham,1.00,0
+England,Arsenal F.C.,Arsenal,1.00,0
+England,Aston Villa F.C.,Aston Villa,1.00,0
+England,Barnet F.C.,Barnet,1.00,0
+England,Barnsley F.C.,Barnsley,1.00,0
+England,Barrow A.F.C.,Barrow,1.00,0
+England,Birmingham City F.C.,Birmingham,0.92,0
+England,Blackburn Rovers F.C.,Blackburn,0.89,0
+England,Blackpool F.C.,Blackpool,1.00,0
+England,Bolton Wanderers F.C.,Bolton,0.84,0
+England,Boreham Wood F.C.,Boreham Wood,1.00,0
+England,Boston United F.C.,Boston Utd,0.87,0
+England,AFC Bournemouth,Bournemouth,1.00,0
+England,Brackley Town F.C.,Brackley Town,1.00,0
+England,Bradford City F.C.,Bradford,0.90,0
+England,Braintree Town F.C.,Braintree Town,1.00,0
+England,Brentford F.C.,Brentford,1.00,0
+England,Brighton & Hove Albion F.C.,Brighton,0.85,0
+England,Bristol City F.C.,Bristol City,1.00,0
+England,Bristol Rovers F.C.,Bristol Rvs,0.88,0
+England,Bromley F.C.,Bromley,1.00,0
+England,Burnley F.C.,Burnley,1.00,0
+England,Burton Albion F.C.,Burton,0.87,0
+England,Bury F.C.,Bury,1.00,0
+England,Cambridge United F.C.,Cambridge,0.89,0
+England,Cardiff City F.C.,Cardiff,0.90,0
+England,Carlisle United F.C.,Carlisle,0.88,0
+England,Charlton Athletic F.C.,Charlton,0.87,0
+England,Chelsea F.C.,Chelsea,1.00,0
+England,Cheltenham Town F.C.,Cheltenham,0.92,0
+England,Chester F.C.,Chester,1.00,0
+England,Chesterfield F.C.,Chesterfield,1.00,0
+England,Chorley F.C.,Chorley,1.00,0
+England,Colchester United F.C.,Colchester,0.90,0
+England,Coventry City F.C.,Coventry,0.90,0
+England,Crawley Town F.C.,Crawley Town,1.00,0
+England,Crewe Alexandra F.C.,Crewe,0.83,0
+England,Crystal Palace F.C.,Crystal Palace,1.00,0
+England,Derby County F.C.,Derby,0.85,0
+England,Doncaster Rovers F.C.,Doncaster,0.89,0
+England,Dover Athletic F.C.,Dover Athletic,1.00,0
+England,Eastleigh F.C.,Eastleigh,1.00,0
+England,Ebbsfleet United F.C.,Ebbsfleet,0.89,0
+England,Everton F.C.,Everton,1.00,0
+England,Exeter City F.C.,Exeter,0.89,0
+England,Fleetwood Town F.C.,Fleetwood Town,1.00,0
+England,Forest Green Rovers F.C.,Forest Green,0.91,0
+England,Fulham F.C.,Fulham,1.00,0
+England,AFC Fylde,Fylde,1.00,0
+England,Gateshead F.C.,Gateshead,1.00,0
+England,Gillingham F.C.,Gillingham,1.00,0
+England,Grimsby Town F.C.,Grimsby,0.90,0
+England,Guiseley A.F.C.,Guiseley,1.00,0
+England,FC Halifax Town,Halifax,0.90,0
+England,Harrogate Town F.C.,Harrogate,0.91,0
+England,Hartlepool United F.C.,Hartlepool,0.90,0
+England,Havant & Waterlooville F.C.,Havant & Waterlooville,1.00,0
+England,Hornchurch F.C.,Hornchurch,1.00,0
+England,Huddersfield Town A.F.C.,Huddersfield,0.93,0
+England,Hull City F.C.,Hull,0.86,0
+England,Ipswich Town F.C.,Ipswich,0.90,0
+England,Kidderminster Harriers F.C.,Kidderminster,0.90,0
+England,Leeds United F.C.,Leeds,0.85,0
+England,Leicester City F.C.,Leicester,0.91,0
+England,Leyton Orient F.C.,Leyton Orient,1.00,0
+England,Lincoln City F.C.,Lincoln,0.90,0
+England,Liverpool F.C.,Liverpool,1.00,0
+England,Luton Town F.C.,Luton,0.88,0
+England,Macclesfield F.C.,Macclesfield,1.00,0
+England,Maidenhead United F.C.,Maidenhead,0.90,0
+England,Maidstone United F.C.,Maidstone,0.89,0
+England,Manchester City F.C.,Man City,1.00,0
+England,Manchester United F.C.,Man United,1.00,0
+England,Mansfield Town F.C.,Mansfield,0.91,0
+England,Middlesbrough F.C.,Middlesbrough,1.00,0
+England,Millwall F.C.,Millwall,1.00,0
+England,Milton Keynes Dons F.C.,Milton Keynes Dons,1.00,0
+England,Morecambe F.C.,Morecambe,1.00,0
+England,Newcastle United F.C.,Newcastle,0.89,0
+England,Newport County A.F.C.,Newport County,1.00,0
+England,Northampton Town F.C.,Northampton,0.92,0
+England,Norwich City F.C.,Norwich,0.90,0
+England,Nottingham Forest F.C.,Nott'm Forest,1.00,0
+England,Notts County F.C.,Notts County,1.00,0
+England,Oldham Athletic A.F.C.,Oldham,0.85,0
+England,Oxford United F.C.,Oxford,0.87,0
+England,Oxford City F.C.,Oxford City,1.00,0
+England,Plymouth Argyle F.C.,Plymouth,0.88,0
+England,Port Vale F.C.,Port Vale,1.00,0
+England,Portsmouth F.C.,Portsmouth,1.00,0
+England,Preston North End F.C.,Preston,0.85,0
+England,Queens Park Rangers F.C.,QPR,1.00,0
+England,Reading F.C.,Reading,1.00,0
+England,Rochdale A.F.C.,Rochdale,1.00,0
+England,Rotherham United F.C.,Rotherham,0.89,0
+England,Salford City F.C.,Salford,0.90,0
+England,Scunthorpe United F.C.,Scunthorpe,0.90,0
+England,Sheffield United F.C.,Sheffield United,1.00,0
+England,Sheffield Wednesday F.C.,Sheffield Weds,1.00,0
+England,Shrewsbury Town F.C.,Shrewsbury,0.92,0
+England,Solihull Moors F.C.,Solihull,0.89,0
+England,Southampton F.C.,Southampton,1.00,0
+England,Southend United F.C.,Southend,0.88,0
+England,Southport F.C.,Southport,1.00,0
+England,Stevenage F.C.,Stevenage,1.00,0
+England,Stockport County F.C.,Stockport,0.89,0
+England,Stoke City F.C.,Stoke,0.88,0
+England,Sunderland A.F.C.,Sunderland,1.00,0
+England,Sutton United F.C.,Sutton,0.87,0
+England,Swansea City F.C.,Swansea,0.90,0
+England,Swindon Town F.C.,Swindon,0.90,0
+England,Tamworth F.C.,Tamworth,1.00,0
+England,Torquay United F.C.,Torquay,0.88,0
+England,Tottenham Hotspur F.C.,Tottenham,0.88,0
+England,Tranmere Rovers F.C.,Tranmere,0.88,0
+England,Truro City F.C.,Truro,0.88,0
+England,Walsall F.C.,Walsall,1.00,0
+England,Watford F.C.,Watford,1.00,0
+England,Wealdstone F.C.,Wealdstone,1.00,0
+England,Welling United F.C.,Welling United,1.00,0
+England,West Bromwich Albion F.C.,West Brom,1.00,0
+England,West Ham United F.C.,West Ham,0.88,0
+England,Weymouth F.C.,Weymouth,1.00,0
+England,Wigan Athletic F.C.,Wigan,0.84,0
+England,Woking F.C.,Woking,1.00,0
+England,Wolverhampton Wanderers F.C.,Wolves,1.00,0
+England,Worthing F.C.,Worthing,1.00,0
+England,Wrexham A.F.C.,Wrexham,1.00,0
+England,Wycombe Wanderers F.C.,Wycombe,0.85,0
+England,Yeovil Town F.C.,Yeovil,0.89,0
+England,York City F.C.,York,0.86,0
+Finland,Helsingin Jalkapalloklubi,HJK,1.00,0
+Finland,FC Honka,Honka,1.00,0
+Finland,Ilves (football),Ilves,1.00,0
+Finland,FC Inter Turku,Inter Turku,1.00,0
+Finland,Kuopion Palloseura,KuPS,1.00,0
+Finland,Mariehamn,Mariehamn,1.00,0
+Finland,Seinäjoen Jalkapallokerho,SJK,1.00,0
+France,AC Ajaccio,Ajaccio,1.00,0
+France,Amiens SC,Amiens,1.00,0
+France,Angers SCO,Angers,1.00,0
+France,FC Annecy,Annecy,1.00,0
+France,AJ Auxerre,Auxerre,1.00,0
+France,SC Bastia,Bastia,1.00,0
+France,AS Béziers (2007),Beziers,1.00,0
+France,FC Girondins de Bordeaux,Bordeaux,1.00,0
+France,US Boulogne,Boulogne,1.00,0
+France,Football Bourg-en-Bresse Péronnas 01,Bourg Peronnas,0.90,0
+France,Stade Brestois 29,Brest,1.00,0
+France,Stade Malherbe Caen,Caen,1.00,0
+France,FC Chambly,Chambly,1.00,0
+France,LB Châteauroux,Chateauroux,1.00,0
+France,Clermont Foot,Clermont,1.00,0
+France,US Concarneau,Concarneau,1.00,0
+France,US Créteil-Lusitanos,Creteil,1.00,0
+France,Dijon FCO,Dijon,1.00,0
+France,USL Dunkerque,Dunkerque,1.00,0
+France,Évian Thonon Gaillard F.C.,Evian Thonon Gaillard,1.00,0
+France,Grenoble Foot 38,Grenoble,0.90,0
+France,En Avant de Guingamp,Guingamp,1.00,0
+France,Stade Lavallois,Laval,1.00,0
+France,Le Havre AC,Le Havre,1.00,0
+France,Le Mans FC,Le Mans,1.00,0
+France,RC Lens,Lens,1.00,0
+France,Lille OSC,Lille,1.00,0
+France,FC Lorient,Lorient,1.00,0
+France,Olympique Lyonnais,Lyon,1.00,0
+France,Olympique de Marseille,Marseille,1.00,0
+France,FC Martigues,Martigues,1.00,0
+France,Metz,Metz,1.00,0
+France,Monaco,Monaco,1.00,0
+France,Montpellier HSC,Montpellier,1.00,0
+France,AS Nancy-Lorraine,Nancy,1.00,0
+France,Nantes,Nantes,1.00,0
+France,OGC Nice,Nice,1.00,0
+France,Nîmes Olympique,Nimes,1.00,0
+France,Chamois Niort,Niort,0.85,0
+France,US Orléans,Orleans,1.00,0
+France,Paris FC,Paris FC,1.00,0
+France,Paris Saint-Germain FC,Paris SG,1.00,0
+France,Pau FC,Pau FC,1.00,0
+France,US Quevilly-Rouen Métropole,Quevilly Rouen,1.00,0
+France,Red Star FC,Red Star,1.00,0
+France,Stade de Reims,Reims,1.00,0
+France,Stade Rennais FC,Rennes,1.00,0
+France,Rodez AF,Rodez,0.91,0
+France,FC Sochaux Montbéliard,Sochaux,1.00,0
+France,Saint-Étienne,St Etienne,1.00,0
+France,Strasbourg,Strasbourg,1.00,0
+France,Toulouse FC,Toulouse,1.00,0
+France,Tours FC,Tours,1.00,0
+France,Troyes AC,Troyes,1.00,0
+France,Valenciennes FC,Valenciennes,1.00,0
+Germany,1. FC Kaiserslautern,1. FC Kaiserslautern,1.00,0
+Germany,1. FC Magdeburg,1. FC Magdeburg,1.00,0
+Germany,1. FC Saarbrücken,1. FC Saarbrücken,1.00,0
+Germany,1. FC Schweinfurt 05,1. FC Schweinfurt 05,1.00,0
+Germany,Mainz 05,1. FSV Mainz 05 II,0.91,0
+Germany,Alemannia Aachen,Alemannia Aachen,1.00,0
+Germany,FC Augsburg,Augsburg,1.00,0
+Germany,FC Bayern Munich,Bayern Munich,1.00,0
+Germany,Arminia Bielefeld,Bielefeld,0.88,0
+Germany,VfL Bochum,Bochum,1.00,0
+Germany,Borussia Dortmund,Borussia Dortmund II,0.96,0
+Germany,Eintracht Braunschweig,Braunschweig,0.89,0
+Germany,Chemnitzer FC,Chemnitzer FC,1.00,0
+Germany,FC Energie Cottbus,Cottbus,0.87,0
+Germany,Arminia Bielefeld,DSC Arminia Bielefeld,0.95,0
+Germany,SV Darmstadt 98,Darmstadt,1.00,0
+Germany,Borussia Dortmund,Dortmund,1.00,0
+Germany,Dynamo Dresden,Dresden,0.88,0
+Germany,MSV Duisburg,Duisburg,0.92,0
+Germany,Dynamo Dresden,Dynamo Dresden,1.00,0
+Germany,Eintracht Frankfurt,Ein Frankfurt,1.00,0
+Germany,Eintracht Braunschweig,Eintracht Braunschweig,1.00,0
+Germany,SV Elversberg,Elversberg,1.00,0
+Germany,FC Energie Cottbus,Energie Cottbus,1.00,0
+Germany,FC Erzgebirge Aue,Erzgebirge Aue,1.00,0
+Germany,FC Carl Zeiss Jena,FC Carl Zeiss Jena,1.00,0
+Germany,FC Ingolstadt 04,FC Ingolstadt 04,1.00,0
+Germany,1. FC Köln,FC Koln,1.00,0
+Germany,FC Rot-Weiß Erfurt,FC Rot-Weiß Erfurt,1.00,0
+Germany,FC Viktoria 1889 Berlin,FC Viktoria 1889 Berlin,1.00,0
+Germany,FSV Frankfurt,FSV Frankfurt,1.00,0
+Germany,FSV Zwickau,FSV Zwickau,1.00,0
+Germany,Fortuna Düsseldorf,Fortuna Dusseldorf,1.00,0
+Germany,Fortuna Düsseldorf,Fortuna Düsseldorf,1.00,0
+Germany,1. FC Köln,Fortuna Köln,0.83,0
+Germany,FSV Frankfurt,Frankfurt FSV,1.00,0
+Germany,SC Freiburg,Freiburg,1.00,0
+Germany,SpVgg Greuther Fürth,Greuther Furth,1.00,0
+Germany,Hallescher FC,Hallescher FC,1.00,0
+Germany,Hamburger SV,Hamburg,0.88,0
+Germany,Hannover 96,Hannover,1.00,0
+Germany,Hannover 96,Hannover 96 II,0.93,0
+Germany,FC Hansa Rostock,Hansa Rostock,1.00,0
+Germany,1. FC Heidenheim,Heidenheim,1.00,0
+Germany,Hertha BSC,Hertha,1.00,0
+Germany,TSG Hoffenheim,Hoffenheim,1.00,0
+Germany,Holstein Kiel,Holstein Kiel,1.00,0
+Germany,FC Ingolstadt 04,Ingolstadt,1.00,0
+Germany,SSV Jahn Regensburg,Jahn Regensburg,1.00,0
+Germany,KFC Uerdingen 05,KFC Uerdingen 05,1.00,0
+Germany,1. FC Kaiserslautern,Kaiserslautern,1.00,0
+Germany,Karlsruher SC,Karlsruhe,0.95,0
+Germany,Karlsruher SC,Karlsruher SC,1.00,0
+Germany,Bayer Leverkusen,Leverkusen,1.00,0
+Germany,Borussia Mönchengladbach,M'gladbach,1.00,0
+Germany,MSV Duisburg,MSV Duisburg,1.00,0
+Germany,1. FC Magdeburg,Magdeburg,1.00,0
+Germany,Mainz 05,Mainz,1.00,0
+Germany,TSV 1860 Munich,Munich 1860,1.00,0
+Germany,1. FC Nürnberg,Nurnberg,1.00,0
+Germany,VfL Osnabrück,Osnabruck,1.00,0
+Germany,SC Paderborn 07,Paderborn,1.00,0
+Germany,SC Preußen Münster,Preußen Münster,1.00,0
+Germany,RB Leipzig,RB Leipzig,1.00,0
+Germany,SSV Jahn Regensburg,Regensburg,0.92,0
+Germany,Rot-Weiss Essen,Rot-Weiss Essen,1.00,0
+Germany,SC Freiburg,SC Freiburg II,0.93,0
+Germany,SC Paderborn 07,SC Paderborn 07,1.00,0
+Germany,SC Verl,SC Verl,1.00,0
+Germany,SG Sonnenhof Großaspach,SG Sonnenhof Großaspach,1.00,0
+Germany,SSV Ulm 1846,SSV Ulm 1846,1.00,0
+Germany,SV Elversberg,SV 07 Elversberg,1.00,0
+Germany,SV Meppen,SV Meppen,1.00,0
+Germany,SV Sandhausen,SV Sandhausen,1.00,0
+Germany,SV Waldhof Mannheim,SV Waldhof Mannheim,1.00,0
+Germany,SV Wehen Wiesbaden,SV Wehen Wiesbaden,1.00,0
+Germany,SV Sandhausen,Sandhausen,1.00,0
+Germany,Schalke 04,Schalke 04,1.00,0
+Germany,SpVgg Bayreuth,SpVgg Oberfranken Bayreuth,0.88,0
+Germany,SpVgg Unterhaching,SpVgg Unterhaching,1.00,0
+Germany,Sportfreunde Lotte,Sportfreunde Lotte,1.00,0
+Germany,FC St. Pauli,St Pauli,1.00,0
+Germany,VfB Stuttgart,Stuttgart,1.00,0
+Germany,Stuttgarter Kickers,Stuttgarter Kickers,1.00,0
+Germany,TSG Hoffenheim,TSG 1899 Hoffenheim II,0.94,0
+Germany,TSV 1860 Munich,TSV 1860 München,0.86,0
+Germany,TSV Havelse,TSV Havelse,1.00,0
+Germany,Türkgücü München,Türkgücü München,1.00,0
+Germany,SSV Ulm 1846,Ulm,0.86,0
+Germany,Union Berlin,Union Berlin,1.00,0
+Germany,VfB Lübeck,VfB Lübeck,1.00,0
+Germany,VfL Oldenburg,VfB Oldenburg,1.00,0
+Germany,VfB Stuttgart,VfB Stuttgart II,0.94,0
+Germany,VfL Osnabrück,VfL Osnabrück,1.00,0
+Germany,VfR Aalen,VfR Aalen,1.00,0
+Germany,FC Viktoria Köln,Viktoria Köln,1.00,0
+Germany,SV Wehen Wiesbaden,Wehen,0.83,0
+Germany,SV Werder Bremen,Werder Bremen,1.00,0
+Germany,SV Werder Bremen,Werder Bremen II,0.95,0
+Germany,VfL Wolfsburg,Wolfsburg,1.00,0
+Germany,Würzburger Kickers,Wurzburger Kickers,1.00,0
+Germany,Würzburger Kickers,Würzburger Kickers,1.00,0
+Greece,AEK Athens F.C.,AEK,1.00,0
+Greece,Aris Thessaloniki F.C.,Aris,1.00,0
+Greece,Asteras Tripolis F.C.,Asteras Tripolis,1.00,0
+Greece,OFI Crete F.C.,OFI Crete,1.00,0
+Greece,Olympiacos F.C.,Olympiakos,1.00,0
+Greece,PAOK FC,PAOK,1.00,0
+Greece,Panathinaikos F.C.,Panathinaikos,1.00,0
+Ireland,Bohemian F.C.,Bohemians,1.00,0
+Ireland,Cork City F.C.,Cork City,1.00,0
+Ireland,Derry City F.C.,Derry City,1.00,0
+Ireland,Dundalk F.C.,Dundalk,1.00,0
+Ireland,Shamrock Rovers F.C.,Shamrock Rovers,1.00,0
+Ireland,Shelbourne F.C.,Shelbourne,1.00,0
+Italy,U.S. Alessandria Calcio 1912,Alessandria,1.00,0
+Italy,U.S. Arezzo,Arezzo,1.00,0
+Italy,Ascoli Picchio F.C. 1898,Ascoli,1.00,0
+Italy,Atalanta BC,Atalanta,1.00,0
+Italy,US Avellino 1912,Avellino,1.00,0
+Italy,SSC Bari,Bari,1.00,0
+Italy,Benevento Calcio,Benevento,1.00,0
+Italy,Bologna FC 1909,Bologna,1.00,0
+Italy,Brescia Calcio,Brescia,1.00,0
+Italy,Cagliari Calcio,Cagliari,1.00,0
+Italy,Carpi F.C. 1909,Carpi,1.00,0
+Italy,Carrarese Calcio 1908,Carrarese,1.00,0
+Italy,US Catanzaro 1929,Catanzaro,1.00,0
+Italy,Cesena FC,Cesena,1.00,0
+Italy,A.C. ChievoVerona,Chievo,1.00,0
+Italy,AS Cittadella,Cittadella,1.00,0
+Italy,Como 1907,Como,1.00,0
+Italy,Cosenza Calcio,Cosenza,1.00,0
+Italy,US Cremonese,Cremonese,1.00,0
+Italy,FC Crotone,Crotone,1.00,0
+Italy,Empoli FC,Empoli,1.00,0
+Italy,Feralpisalò,FeralpiSalo,1.00,0
+Italy,Fiorentina,Fiorentina,1.00,0
+Italy,Foggia Calcio,Foggia,1.00,0
+Italy,Frosinone Calcio,Frosinone,1.00,0
+Italy,Genoa CFC,Genoa,1.00,0
+Italy,Inter Milan,Inter,1.00,0
+Italy,SS Juve Stabia,Juve Stabia,1.00,0
+Italy,Juventus FC,Juventus,1.00,0
+Italy,SS Lazio,Lazio,1.00,0
+Italy,US Lecce,Lecce,1.00,0
+Italy,A.S. Livorno Calcio,Livorno,1.00,0
+Italy,Mantova 1911 S.S.D.,Mantova,1.00,0
+Italy,Milan,Milan,1.00,0
+Italy,Modena FC 2018,Modena,1.00,0
+Italy,S.S. Monza 1912,Monza,1.00,0
+Italy,SSC Napoli,Napoli,1.00,0
+Italy,Novara Calcio,Novara,1.00,0
+Italy,Calcio Padova,Padova,1.00,0
+Italy,U.S. Città di Palermo,Palermo,1.00,0
+Italy,Parma Calcio 1913,Parma,1.00,0
+Italy,A.C. Perugia Calcio,Perugia,1.00,0
+Italy,Delfino Pescara 1936,Pescara,1.00,0
+Italy,Pisa SC,Pisa,1.00,0
+Italy,Pordenone Calcio,Pordenone,1.00,0
+Italy,F.C. Pro Vercelli 1892,Pro Vercelli,1.00,0
+Italy,AC Reggiana 1919,Reggiana,1.00,0
+Italy,Reggina 1914,Reggina,1.00,0
+Italy,Roma,Roma,1.00,0
+Italy,US Salernitana 1919,Salernitana,1.00,0
+Italy,UC Sampdoria,Sampdoria,1.00,0
+Italy,US Sassuolo Calcio,Sassuolo,1.00,0
+Italy,S.P.A.L. 2013,Spal,1.00,0
+Italy,Spezia Calcio,Spezia,1.00,0
+Italy,FC Südtirol,Sudtirol,1.00,0
+Italy,Ternana Calcio,Ternana,1.00,0
+Italy,Torino FC,Torino,1.00,0
+Italy,Trapani Calcio,Trapani,1.00,0
+Italy,Udinese Calcio,Udinese,1.00,0
+Italy,Venezia FC,Venezia,1.00,0
+Italy,Hellas Verona FC,Verona,0.87,0
+Italy,Vicenza Calcio,Vicenza,1.00,0
+Italy,Virtus Entella,Virtus Entella,1.00,0
+Netherlands,AZ Alkmaar,AZ Alkmaar,1.00,0
+Netherlands,Ajax,Ajax,1.00,0
+Netherlands,Almere City FC,Almere City,1.00,0
+Netherlands,SC Cambuur,Cambuur,1.00,0
+Netherlands,ADO Den Haag,Den Haag,0.92,0
+Netherlands,Excelsior '31,Excelsior,1.00,0
+Netherlands,FC Emmen,FC Emmen,1.00,0
+Netherlands,SC Feyenoord,Feyenoord,1.00,0
+Netherlands,Fortuna Sittard,For Sittard,0.85,0
+Netherlands,Go Ahead Eagles,Go Ahead Eagles,1.00,0
+Netherlands,De Graafschap,Graafschap,1.00,0
+Netherlands,FC Groningen,Groningen,1.00,0
+Netherlands,sc Heerenveen,Heerenveen,1.00,0
+Netherlands,Heracles Almelo,Heracles,0.88,0
+Netherlands,NAC Breda,NAC Breda,1.00,0
+Netherlands,NEC Nijmegen,Nijmegen,0.92,0
+Netherlands,PSV Eindhoven,PSV Eindhoven,1.00,0
+Netherlands,Roda '46,Roda,1.00,0
+Netherlands,Sparta Rotterdam,Sparta Rotterdam,1.00,0
+Netherlands,Telstar (football club),Telstar,1.00,0
+Netherlands,Twente,Twente,1.00,0
+Netherlands,Utrecht,Utrecht,1.00,0
+Netherlands,VVV-Venlo,VVV Venlo,1.00,0
+Netherlands,Vitesse Arnhem,Vitesse,1.00,0
+Netherlands,FC Volendam,Volendam,1.00,0
+Netherlands,RKC Waalwijk,Waalwijk,0.92,0
+Netherlands,PEC Zwolle,Zwolle,0.90,0
+Norway,FK Bodø/Glimt,Bodo/Glimt,0.95,0
+Norway,SK Brann,Brann,1.00,0
+Norway,Fredrikstad FK,Fredrikstad,1.00,0
+Norway,Lillestrøm SK,Lillestrom,0.95,0
+Norway,Molde FK,Molde,1.00,0
+Norway,Rosenborg BK,Rosenborg,1.00,0
+Norway,Sarpsborg 08 FF,Sarpsborg 08,1.00,0
+Norway,Tromsø IL,Tromso,0.91,0
+Norway,Viking FK,Viking,1.00,0
+Poland,KS Cracovia,Cracovia,1.00,0
+Poland,Górnik Zabrze,Gornik Zabrze,1.00,0
+Poland,Jagiellonia Białystok,Jagiellonia,0.89,0
+Poland,Lech Poznań,Lech Poznan,1.00,0
+Poland,Legia Warsaw,Legia,0.85,0
+Poland,Piast Gliwice,Piast Gliwice,1.00,0
+Poland,Raków Częstochowa,Rakow,0.82,0
+Portugal,AVS Futebol SAD,AVS,1.00,0
+Portugal,Associação Académica de Coimbra – O.A.F.,Academica,1.00,0
+Portugal,Académico de Viseu FC,Academico Viseu,1.00,0
+Portugal,Futebol Clube de Alverca,Alverca,1.00,0
+Portugal,F.C. Arouca,Arouca,1.00,0
+Portugal,C.D. Aves,Aves,0.92,0
+Portugal,"Clube de Futebol ""Os Belenenses""",Belenenses,1.00,0
+Portugal,SL Benfica,Benfica,1.00,0
+Portugal,Boavista F.C.,Boavista,1.00,0
+Portugal,Casa Pia A.C.,Casa Pia,1.00,0
+Portugal,G.D. Chaves,Chaves,1.00,0
+Portugal,G.D. Estoril Praia,Estoril,1.00,0
+Portugal,C.F. Estrela da Amadora,Estrela,0.85,0
+Portugal,F.C. Famalicão,Famalicao,1.00,0
+Portugal,S.C. Farense,Farense,1.00,0
+Portugal,C.D. Feirense,Feirense,1.00,0
+Portugal,Gil Vicente F.C.,Gil Vicente,1.00,0
+Portugal,Vitória de Guimarães,Guimaraes,1.00,0
+Portugal,C.S. Marítimo,Maritimo,1.00,0
+Portugal,Moreirense F.C.,Moreirense,1.00,0
+Portugal,C.D. Nacional,Nacional,1.00,0
+Portugal,F.C. Paços de Ferreira,Pacos Ferreira,1.00,0
+Portugal,Portimonense S.C. (football team),Portimonense,1.00,0
+Portugal,Porto,Porto,1.00,0
+Portugal,Rio Ave F.C.,Rio Ave,1.00,0
+Portugal,C.D. Santa Clara,Santa Clara,1.00,0
+Portugal,Vitória F.C.,Setubal,0.87,0
+Portugal,S.C. Braga,Sp Braga,1.00,0
+Portugal,Sporting Clube de Portugal,Sp Lisbon,1.00,0
+Portugal,C.D. Tondela,Tondela,1.00,0
+Portugal,C.F. União,Uniao Madeira,0.95,0
+Portugal,F.C. Vizela,Vizela,1.00,0
+Romania,FC Astra Giurgiu,Astra,0.85,0
+Romania,CFR Cluj,CFR Cluj,1.00,0
+Romania,FC Corvinul Hunedoara,Corvinul,0.86,0
+Romania,FC Botoșani,FC Botosani,1.00,0
+Romania,FCSB,FCSB,1.00,0
+Romania,Farul Constanța,Farul Constanta,1.00,0
+Romania,Viitorul Constanța,Viitorul Constanta,1.00,0
+Scotland,Aberdeen F.C.,Aberdeen,1.00,0
+Scotland,Albion Rovers F.C.,Albion Rvs,0.87,0
+Scotland,Alloa Athletic F.C.,Alloa,0.84,0
+Scotland,Annan Athletic F.C.,Annan Athletic,1.00,0
+Scotland,Arbroath F.C.,Arbroath,1.00,0
+Scotland,Ayr United F.C.,Ayr,0.82,0
+Scotland,Berwick Rangers F.C.,Berwick,0.87,0
+Scotland,Bonnyrigg Rose,Bonnyrigg Rose,1.00,0
+Scotland,Brechin City F.C.,Brechin,0.90,0
+Scotland,Celtic F.C.,Celtic,1.00,0
+Scotland,Clyde F.C.,Clyde,1.00,0
+Scotland,Cove Rangers F.C.,Cove Rangers,1.00,0
+Scotland,Cowdenbeath F.C.,Cowdenbeath,1.00,0
+Scotland,Dumbarton F.C.,Dumbarton,1.00,0
+Scotland,Dundee F.C.,Dundee,1.00,0
+Scotland,Dundee United F.C.,Dundee United,1.00,0
+Scotland,Dunfermline Athletic F.C.,Dunfermline,0.89,0
+Scotland,East Fife F.C.,East Fife,1.00,0
+Scotland,East Kilbride F.C.,East Kilbride,1.00,0
+Scotland,East Stirlingshire F.C.,East Stirling,0.84,0
+Scotland,Edinburgh City F.C.,Edinburgh City,1.00,0
+Scotland,Elgin City F.C.,Elgin,0.88,0
+Scotland,Edinburgh,FC Edinburgh,1.00,0
+Scotland,Falkirk F.C.,Falkirk,1.00,0
+Scotland,Forfar Athletic F.C.,Forfar,0.85,0
+Scotland,Hamilton Academical F.C.,Hamilton,0.86,0
+Scotland,Heart of Midlothian F.C.,Hearts,1.00,0
+Scotland,Hibernian F.C.,Hibernian,1.00,0
+Scotland,Inverness Caledonian Thistle F.C.,Inverness C,1.00,0
+Scotland,Kelty Hearts F.C.,Kelty Hearts,1.00,0
+Scotland,Kilmarnock F.C.,Kilmarnock,1.00,0
+Scotland,Livingston F.C.,Livingston,1.00,0
+Scotland,Montrose F.C.,Montrose,1.00,0
+Scotland,Greenock Morton F.C.,Morton,0.85,0
+Scotland,Motherwell F.C.,Motherwell,1.00,0
+Scotland,Partick Thistle F.C.,Partick,0.87,0
+Scotland,Peterhead F.C.,Peterhead,1.00,0
+Scotland,Queen of the South F.C.,Queen of Sth,0.92,0
+Scotland,Queen's Park F.C.,Queens Park,0.96,0
+Scotland,Raith Rovers F.C.,Raith Rvs,0.86,0
+Scotland,Rangers F.C.,Rangers,1.00,0
+Scotland,Ross County F.C.,Ross County,1.00,0
+Scotland,The Spartans,Spartans,1.00,0
+Scotland,St Johnstone F.C.,St Johnstone,1.00,0
+Scotland,St Mirren F.C.,St Mirren,1.00,0
+Scotland,Stenhousemuir F.C.,Stenhousemuir,1.00,0
+Scotland,Stirling Albion F.C.,Stirling,0.88,0
+Scotland,Stranraer F.C.,Stranraer,1.00,0
+Spain,Deportivo Alavés,Alaves,1.00,0
+Spain,Albacete Balompié,Albacete,1.00,0
+Spain,AD Alcorcón,Alcorcon,1.00,0
+Spain,UD Almería,Almeria,1.00,0
+Spain,SD Amorebieta,Amorebieta,1.00,0
+Spain,FC Andorra,Andorra,1.00,0
+Spain,Athletic Bilbao,Ath Bilbao,1.00,0
+Spain,Atlético Madrid,Ath Madrid,1.00,0
+Spain,FC Barcelona,Barcelona,1.00,0
+Spain,Barcelona,Barcelona B,0.95,0
+Spain,Real Betis,Betis,1.00,0
+Spain,Burgos CF,Burgos,1.00,0
+Spain,Cádiz CF,Cadiz,1.00,0
+Spain,FC Cartagena,Cartagena,1.00,0
+Spain,CD Castellón,Castellon,1.00,0
+Spain,RC Celta de Vigo,Celta,1.00,0
+Spain,AD Ceuta FC,Ceuta,1.00,0
+Spain,Córdoba CF,Cordoba,1.00,0
+Spain,Cultural y Deportiva Leonesa,Cultural Leonesa,1.00,0
+Spain,SD Eibar,Eibar,1.00,0
+Spain,Elche CF,Elche,1.00,0
+Spain,CD Eldense,Eldense,1.00,0
+Spain,RCD Espanyol,Espanol,1.00,0
+Spain,Extremadura UD,Extremadura UD,1.00,0
+Spain,Racing de Ferrol,Ferrol,0.87,0
+Spain,CF Fuenlabrada,Fuenlabrada,1.00,0
+Spain,Getafe CF,Getafe,1.00,0
+Spain,Gimnàstic de Tarragona,Gimnastic,1.00,0
+Spain,Girona FC,Girona,1.00,0
+Spain,Granada CF,Granada,1.00,0
+Spain,SD Huesca,Huesca,1.00,0
+Spain,UD Ibiza,Ibiza,1.00,0
+Spain,Deportivo de La Coruña,La Coruna,1.00,0
+Spain,UD Las Palmas,Las Palmas,1.00,0
+Spain,CD Leganés,Leganes,1.00,0
+Spain,Levante UD,Levante,1.00,0
+Spain,UE Llagostera,Llagostera,1.00,0
+Spain,UD Logroñés,Logrones,1.00,0
+Spain,Lorca FC,Lorca,1.00,0
+Spain,CD Lugo,Lugo,1.00,0
+Spain,Málaga CF,Malaga,1.00,0
+Spain,RCD Mallorca,Mallorca,1.00,0
+Spain,CD Mirandés,Mirandes,1.00,0
+Spain,CD Numancia,Numancia,1.00,0
+Spain,CA Osasuna,Osasuna,1.00,0
+Spain,Real Oviedo,Oviedo,1.00,0
+Spain,SD Ponferradina,Ponferradina,1.00,0
+Spain,CF Rayo Majadahonda,Rayo Majadahonda,1.00,0
+Spain,Real Madrid CF,Real Madrid,1.00,0
+Spain,CF Reus Deportiu,Reus Deportiu,1.00,0
+Spain,CE Sabadell FC,Sabadell,1.00,0
+Spain,Racing de Santander,Santander,0.89,0
+Spain,Sevilla FC,Sevilla,1.00,0
+Spain,Sevilla,Sevilla B,0.94,0
+Spain,Real Sociedad,Sociedad,1.00,0
+Spain,Sporting de Gijón,Sp Gijon,1.00,0
+Spain,CD Tenerife,Tenerife,1.00,0
+Spain,UCAM Murcia CF,UCAM Murcia,1.00,0
+Spain,Valencia CF,Valencia,1.00,0
+Spain,Real Valladolid,Valladolid,1.00,0
+Spain,Rayo Vallecano,Vallecano,1.00,0
+Spain,Villarreal CF,Villarreal,1.00,0
+Spain,Villarreal,Villarreal B,0.96,0
+Spain,Real Zaragoza,Zaragoza,1.00,0
+Sweden,AIK Fotboll,AIK,1.00,0
+Sweden,Djurgårdens IF Fotboll,Djurgarden,0.95,0
+Sweden,IF Elfsborg,Elfsborg,1.00,0
+Sweden,IFK Göteborg,Goteborg,0.92,0
+Sweden,BK Häcken,Hacken,1.00,0
+Sweden,Hammarby IF,Hammarby,1.00,0
+Sweden,Malmö FF,Malmo FF,1.00,0
+Sweden,Mjällby AIF,Mjallby,0.91,0
+Sweden,IFK Norrköping,Norrkoping,0.93,0
+Sweden,Östersunds FK,Ostersunds,1.00,0
+Switzerland,FC Basel,Basel,1.00,0
+Switzerland,Lausanne-Sport,Lausanne,0.89,0
+Switzerland,Lugano,Lugano,1.00,0
+Switzerland,Servette FC,Servette,1.00,0
+Switzerland,Sion,Sion,1.00,0
+Switzerland,St. Gallen,St. Gallen,1.00,0
+Switzerland,Thun,Thun,1.00,0
+Switzerland,Young Boys,Young Boys,1.00,0
+Switzerland,Zürich,Zurich,1.00,0
+Turkey,Adana Demirspor,Ad. Demirspor,0.89,0
+Turkey,Adanaspor,Adanaspor,1.00,0
+Turkey,Akhisar Belediyespor,Akhisar Belediyespor,1.00,0
+Turkey,Alanyaspor,Alanyaspor,1.00,0
+Turkey,Altay SK,Altay,1.00,0
+Turkey,Amedspor,Amedspor,1.00,0
+Turkey,MKE Ankaragücü,Ankaragucu,0.93,0
+Turkey,Antalyaspor,Antalyaspor,1.00,0
+Turkey,Beşiktaş J.K.,Besiktas,1.00,0
+Turkey,Bodrumspor,Bodrumspor,1.00,0
+Turkey,Bursaspor,Bursaspor,1.00,0
+Turkey,Çorum FK,Corum,1.00,0
+Turkey,Denizlispor,Denizlispor,1.00,0
+Turkey,Erzurumspor FK,Erzurumspor,1.00,0
+Turkey,Eskişehirspor,Eskisehirspor,1.00,0
+Turkey,Eyüpspor,Eyupspor,1.00,0
+Turkey,Fenerbahçe_S.K._(football),Fenerbahce,1.00,0
+Turkey,Galatasaray_S.K._(football),Galatasaray,1.00,0
+Turkey,Gaziantep FK,Gaziantep,1.00,0
+Turkey,Gençlerbirliği S.K.,Genclerbirligi,1.00,0
+Turkey,Giresunspor,Giresunspor,1.00,0
+Turkey,Göztepe_S.K.,Goztep,0.92,0
+Turkey,Hatayspor,Hatayspor,1.00,0
+Turkey,İstanbulspor,Istanbulspor,1.00,0
+Turkey,Kardemir Karabükspor,Karabukspor,0.89,0
+Turkey,Fatih Karagümrük SK,Karagumruk,0.91,0
+Turkey,Kasımpaşa_S.K.,Kasimpasa,0.94,0
+Turkey,Kayserispor,Kayserispor,1.00,0
+Turkey,Kocaelispor,Kocaelispor,1.00,0
+Turkey,Konyaspor,Konyaspor,1.00,0
+Turkey,Yeni Mersin İdman Yurdu,Mersin Idman Yurdu,0.95,0
+Turkey,Osmanlıspor FK,Osmanlispor,0.95,0
+Turkey,Pendikspor,Pendikspor,1.00,0
+Turkey,Çaykur Rizespor,Rizespor,0.88,0
+Turkey,Samsunspor,Samsunspor,1.00,0
+Turkey,Sivasspor,Sivasspor,1.00,0
+Turkey,Trabzonspor,Trabzonspor,1.00,0
+Turkey,Ümraniyespor,Umraniyespor,1.00,0
+Turkey,Yeni Malatyaspor,Yeni Malatyaspor,1.00,0
